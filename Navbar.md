@@ -1,21 +1,4 @@
-# Navbar Component
-
-## Amaç
-
-Bu bölümde projenin üst navigasyon alanı olan Navbar componentinin yapısı açıklanmaktadır. Navbar, Figma tasarımındaki desktop ve responsive görünümler referans alınarak geliştirilmiştir.
-
-Temel amaç; logo, navigation linkleri, kullanıcı aksiyon butonları ve mobil menü yapısını düzenli, okunabilir ve responsive bir component içerisinde yönetmektir.
-
-## Kullanılan Teknolojiler
-
-| Teknoloji    | Kullanım Amacı                                                                          |
-| ------------ | --------------------------------------------------------------------------------------- |
-| React        | Navbar component yapısını oluşturmak ve mobil menü state yönetimini sağlamak            |
-| Tailwind CSS | Layout, spacing, typography, renk ve responsive görünüm düzenlemelerini yapmak          |
-| Figma        | Navbar hizalaması, ölçüleri, renkleri ve desktop/mobile tasarım referansını takip etmek |
-| Vite         | React geliştirme ortamını yönetmek                                                      |
-
-## Yapılan Geliştirmeler
+## Navbar Component
 
 * Navbar yapısı Figma tasarımına uygun şekilde üç ana bölüme ayrıldı:
 
