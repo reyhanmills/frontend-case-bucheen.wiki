@@ -42,10 +42,13 @@ import tailwindcss from '@tailwindcss/vite'
 `export default defineConfig({`
   `plugins: [react(), tailwindcss()],`
 `})`
+
 6. Tailwind CSS’i Projeye Dahil Etme
 `@import "tailwindcss";`
+
 7. Projeyi Çalıştırma
 `npm run dev`
+
 Sonuç
 
 Bu kurulum ile React, Vite ve Tailwind CSS tabanlı modern bir frontend geliştirme ortamı oluşturuldu. Proje; component bazlı geliştirme, düzenli dosya yapısı, responsive tasarım ve Figma’ya sadık arayüz geliştirme hedefleri doğrultusunda hazırlanmıştır.
